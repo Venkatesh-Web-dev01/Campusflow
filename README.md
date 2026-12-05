@@ -80,7 +80,7 @@ According to the Campusflow repository's language breakdown, it uses four progra
 
 >JavaScript (87.1%) — powers the frontend and service layer (including React components, hooks, and utilities like App.jsx, api.js, and useOpportunities.js).
 
->
+>PLpgSQL (6.6%) — used for database logic/schemas (alongside supabase_schema.sql).
 
 >
 
