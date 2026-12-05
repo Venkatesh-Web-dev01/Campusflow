@@ -82,7 +82,7 @@ According to the Campusflow repository's language breakdown, it uses four progra
 
 >PLpgSQL (6.6%) — used for database logic/schemas (alongside supabase_schema.sql).
 
->
+>CSS (6%) — handles styling (such as App.css and index.css).
 
 >
 ---
