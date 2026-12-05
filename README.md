@@ -76,6 +76,8 @@ src/
 
 The [`vercel.json`](./vercel.json) handles SPA routing automatically.
 
+According to the Campusflow repository's language breakdown, it uses four programming languages:
+
 ---
 
 ## 👥 Team
