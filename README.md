@@ -78,6 +78,13 @@ The [`vercel.json`](./vercel.json) handles SPA routing automatically.
 
 According to the Campusflow repository's language breakdown, it uses four programming languages:
 
+>JavaScript (87.1%) — powers the frontend and service layer (including React components, hooks, and utilities like App.jsx, api.js, and useOpportunities.js).
+
+>
+
+>
+
+>
 ---
 
 ## 👥 Team
