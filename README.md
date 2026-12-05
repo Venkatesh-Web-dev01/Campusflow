@@ -84,7 +84,7 @@ According to the Campusflow repository's language breakdown, it uses four progra
 
 >CSS (6%) — handles styling (such as App.css and index.css).
 
->
+>HTML (0.3%) — used for the entry markup in index.html.
 ---
 
 ## 👥 Team
